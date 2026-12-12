@@ -2,7 +2,7 @@
 :root {
     --bg-primary: #070D19;
     --bg-surface: #0F172A;
-    --bg-card: rgba(15, 23, 42, 0.82);
+    --bg-card: rgba(15, 23, 42, 0.78);
     --border-subtle: rgba(148, 163, 184, 0.16);
     --border-accent: rgba(34, 211, 238, 0.45);
     --accent: #22D3EE;
@@ -33,7 +33,6 @@ body {
     color: var(--text-main);
     line-height: 1.6;
     overflow-x: hidden;
-    min-height: 100vh;
     -webkit-font-smoothing: antialiased;
 }
 
@@ -52,135 +51,6 @@ a {
     max-width: 1120px;
     margin: 0 auto;
     padding: 0 20px;
-}
-
-/* ================= LIVE DIAGONAL AMBIENT BACKGROUND ================= */
-.bg-marquee-layer {
-    position: fixed;
-    top: -15vh;
-    left: -15vw;
-    width: 130vw;
-    height: 130vh;
-    z-index: 0;
-    pointer-events: none;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    transform: rotate(-10deg);
-    opacity: 0.07;
-    -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 90%);
-    mask-image: radial-gradient(ellipse at center, black 35%, transparent 90%);
-}
-
-.bg-marquee-row {
-    width: 100%;
-    overflow: hidden;
-}
-
-.bg-marquee-track {
-    display: flex;
-    width: max-content;
-    will-change: transform;
-}
-
-.bg-track-left {
-    animation: bgScrollLeft 42s linear infinite;
-}
-
-.bg-track-right {
-    animation: bgScrollRight 48s linear infinite;
-}
-
-.bg-track-left-slow {
-    animation: bgScrollLeft 56s linear infinite;
-}
-
-.bg-marquee-group {
-    display: flex;
-    align-items: center;
-    gap: 90px;
-    padding-right: 90px;
-    flex-shrink: 0;
-}
-
-.bg-logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 16px;
-    font-size: 3.4rem;
-    color: #38BDF8;
-    white-space: nowrap;
-    user-select: none;
-    line-height: 1;
-}
-
-.bg-logo i {
-    font-size: 3.6rem;
-}
-
-.bg-linux {
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-}
-
-.bg-vmware {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: 3.7rem;
-    letter-spacing: -0.04em;
-}
-
-.bg-ms {
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-}
-
-.bg-lenovo {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 900;
-    letter-spacing: -0.03em;
-}
-
-.bg-cisco {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    letter-spacing: 0.2em;
-}
-
-.bg-aws {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 800;
-    letter-spacing: 0.06em;
-}
-
-.bg-ps {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    letter-spacing: -0.01em;
-}
-
-.bg-py {
-    font-family: 'Inter', sans-serif;
-    font-weight: 600;
-}
-
-.bg-blancco {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 800;
-    letter-spacing: 0.16em;
-}
-
-@keyframes bgScrollLeft {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-}
-
-@keyframes bgScrollRight {
-    0% { transform: translateX(-50%); }
-    100% { transform: translateX(0); }
 }
 
 /* ================= NAVIGATION ================= */
@@ -267,7 +137,7 @@ nav .container {
 /* ================= HERO SECTION ================= */
 .hero {
     text-align: center;
-    padding: 64px 0 64px;
+    padding: 56px 0 36px;
 }
 
 .status-pill {
@@ -410,8 +280,7 @@ nav .container {
 .btn-outline {
     border: 1px solid var(--border-accent);
     color: var(--text-main);
-    background: rgba(15, 23, 42, 0.7);
-    backdrop-filter: blur(8px);
+    background: rgba(15, 23, 42, 0.6);
 }
 
 .btn-outline:hover {
@@ -439,7 +308,6 @@ nav .container {
     justify-content: center;
     font-size: 1.2rem;
     color: var(--text-muted);
-    backdrop-filter: blur(8px);
 }
 
 .social-icon:hover {
@@ -447,6 +315,227 @@ nav .container {
     border-color: var(--accent);
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(34, 211, 238, 0.2);
+}
+
+/* ================= DIAGONAL FLOATING TECH MARQUEE ================= */
+.clients-section {
+    padding: 36px 0 84px;
+    overflow: hidden;
+    position: relative;
+}
+
+.clients-eyebrow {
+    text-align: center;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--text-dim);
+    margin-bottom: 34px;
+}
+
+.marquee-stage {
+    position: relative;
+    width: 108%;
+    margin-left: -4%;
+    transform: rotate(-2.5deg);
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 20px 0;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+}
+
+.marquee-row {
+    width: 100%;
+    overflow: hidden;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+}
+
+.track-left {
+    animation: scrollLeft 32s linear infinite;
+}
+
+.track-right {
+    animation: scrollRight 36s linear infinite;
+}
+
+.marquee-row:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+.marquee-group {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding-right: 60px;
+    flex-shrink: 0;
+}
+
+.client-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    white-space: nowrap;
+    color: rgba(186, 230, 253, 0.62);
+    transition: color 0.3s ease, transform 0.3s ease, filter 0.3s ease;
+    cursor: default;
+    user-select: none;
+}
+
+.client-logo:hover {
+    color: #FFFFFF;
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 18px rgba(34, 211, 238, 0.55));
+}
+
+.client-logo i {
+    color: var(--accent);
+    opacity: 0.85;
+    font-size: 1.1em;
+}
+
+.logo-svg {
+    height: 16px;
+    width: auto;
+    color: var(--accent);
+    opacity: 0.85;
+    flex-shrink: 0;
+}
+
+.client-logo em {
+    font-style: normal;
+    font-weight: 300;
+    opacity: 0.8;
+}
+
+.client-logo b {
+    color: rgba(34, 211, 238, 0.85);
+}
+
+/* Distinctive Tech Brand Typography */
+.logo-linux {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    letter-spacing: 0.08em;
+}
+
+.logo-vmware {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 2.15rem;
+    letter-spacing: -0.04em;
+}
+
+.logo-ms {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 1.85rem;
+    letter-spacing: -0.02em;
+}
+
+.logo-lenovo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 2rem;
+    letter-spacing: -0.03em;
+}
+
+.logo-cisco {
+    flex-direction: column;
+    gap: 2px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1.65rem;
+    letter-spacing: 0.22em;
+    line-height: 1;
+}
+
+.logo-aws {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.95rem;
+    letter-spacing: 0.06em;
+}
+
+.logo-ps {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1.85rem;
+}
+
+.logo-py {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 1.85rem;
+}
+
+.logo-autopilot {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 1.7rem;
+}
+
+.logo-intune {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 1.75rem;
+}
+
+.logo-ad {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 1.65rem;
+    letter-spacing: -0.01em;
+}
+
+.logo-blancco {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.75rem;
+    letter-spacing: 0.16em;
+}
+
+.logo-sec {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 1.7rem;
+}
+
+.logo-nessus {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 1.8rem;
+    letter-spacing: 0.14em;
+}
+
+.logo-github {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+
+.logo-bash {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 1.7rem;
+}
+
+@keyframes scrollLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+@keyframes scrollRight {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
 }
 
 /* ================= INNER PAGES (EXPERIENCE, PROJECTS, CERTS) ================= */
@@ -658,7 +747,7 @@ nav .container {
     border-radius: 50%;
     position: fixed;
     pointer-events: none;
-    z-index: 1;
+    z-index: 0;
     transform: translate(-50%, -50%);
     filter: blur(40px);
 }
@@ -673,31 +762,6 @@ nav .container {
     .mouse-glow {
         display: none;
     }
-
-    .bg-marquee-layer {
-        opacity: 0.06;
-    }
-
-    .bg-marquee-group {
-        gap: 56px;
-        padding-right: 56px;
-    }
-
-    .bg-logo {
-        font-size: 2.3rem;
-    }
-
-    .bg-logo i {
-        font-size: 2.5rem;
-    }
-
-    .bg-vmware {
-        font-size: 2.5rem;
-    }
-
-    .bg-track-left { animation-duration: 30s; }
-    .bg-track-right { animation-duration: 36s; }
-    .bg-track-left-slow { animation-duration: 42s; }
 
     .nav-toggle {
         display: inline-flex;
@@ -740,7 +804,7 @@ nav .container {
     }
 
     .hero {
-        padding: 40px 0 40px;
+        padding: 36px 0 24px;
     }
 
     .status-pill {
@@ -785,6 +849,27 @@ nav .container {
     .btn {
         width: 100%;
         padding: 13px 20px;
+    }
+
+    .clients-section {
+        padding: 24px 0 64px;
+    }
+
+    .marquee-stage {
+        gap: 20px;
+        transform: rotate(-2deg);
+    }
+
+    .marquee-group {
+        gap: 38px;
+        padding-right: 38px;
+    }
+
+    .track-left { animation-duration: 24s; }
+    .track-right { animation-duration: 28s; }
+
+    .client-logo {
+        font-size: 1.4rem !important;
     }
 
     .exp-item {
