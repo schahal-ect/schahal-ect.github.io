@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
-    // Mobile Hamburger Menu Toggle
+    // 1. Mobile Hamburger Menu Toggle
     const navToggle = document.getElementById("navToggle");
     const navLinks = document.getElementById("navLinks");
 
@@ -12,7 +12,37 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Smooth Cursor Glow (Desktop pointer devices only)
+    // 2. One-Tap Copy Email + Toast Notification
+    const toast = document.getElementById("toast");
+    const copyButtons = document.querySelectorAll(".copy-email-btn");
+    let toastTimer;
+
+    function showToast(message) {
+        if (!toast) return;
+        toast.querySelector("span").textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+            toast.classList.remove("show");
+        }, 2800);
+    }
+
+    copyButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            const email = btn.getAttribute("data-email") || "saketchahal13579@gmail.com";
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(email).then(function () {
+                    showToast(email + " copied!");
+                }).catch(function () {
+                    window.location.href = "mailto:" + email;
+                });
+            } else {
+                window.location.href = "mailto:" + email;
+            }
+        });
+    });
+
+    // 3. Smooth Cursor Glow (Desktop pointer devices only)
     const glow = document.querySelector(".mouse-glow");
     if (glow && window.matchMedia("(pointer: fine)").matches) {
         let mouseX = window.innerWidth / 2;
