@@ -8,6 +8,7 @@
     --accent: #22D3EE;
     --accent-hover: #06B6D4;
     --accent-soft: rgba(34, 211, 238, 0.12);
+    --lenovo-red: #E2231A;
     --text-main: #F8FAFC;
     --text-muted: #94A3B8;
     --text-dim: #64748B;
@@ -47,6 +48,10 @@ a {
     transition: all 0.25s ease;
 }
 
+button {
+    font-family: inherit;
+}
+
 .container {
     max-width: 1120px;
     margin: 0 auto;
@@ -54,7 +59,7 @@ a {
 }
 
 /* ================= NAVIGATION ================= */
-nav {
+nav:not(.mobile-bottom-nav) {
     background: rgba(7, 13, 25, 0.85);
     border-bottom: 1px solid var(--border-subtle);
     padding: 14px 0;
@@ -65,7 +70,7 @@ nav {
     -webkit-backdrop-filter: blur(16px);
 }
 
-nav .container {
+nav:not(.mobile-bottom-nav) .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -119,13 +124,19 @@ nav .container {
 }
 
 .primary-nav-btn {
-    padding: 9px 20px;
+    padding: 9px 18px;
     background: var(--accent);
     color: #070D19 !important;
+    border: none;
     border-radius: 8px;
     font-weight: 700 !important;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
     box-shadow: 0 0 20px rgba(34, 211, 238, 0.25);
+    transition: all 0.25s ease;
 }
 
 .primary-nav-btn:hover {
@@ -212,7 +223,7 @@ nav .container {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
-    max-width: 520px;
+    max-width: 540px;
     margin: 0 auto 28px;
 }
 
@@ -227,7 +238,7 @@ nav .container {
 .stat-num {
     display: block;
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 1.35rem;
+    font-size: 1.32rem;
     font-weight: 700;
     color: var(--accent);
     line-height: 1.2;
@@ -235,9 +246,9 @@ nav .container {
 
 .stat-label {
     display: block;
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     color: var(--text-muted);
-    margin-top: 2px;
+    margin-top: 3px;
     text-transform: uppercase;
     letter-spacing: 0.04em;
 }
@@ -308,6 +319,8 @@ nav .container {
     justify-content: center;
     font-size: 1.2rem;
     color: var(--text-muted);
+    cursor: pointer;
+    transition: all 0.25s ease;
 }
 
 .social-icon:hover {
@@ -319,7 +332,7 @@ nav .container {
 
 /* ================= DIAGONAL FLOATING TECH MARQUEE ================= */
 .clients-section {
-    padding: 36px 0 84px;
+    padding: 28px 0 60px;
     overflow: hidden;
     position: relative;
 }
@@ -331,7 +344,7 @@ nav .container {
     text-transform: uppercase;
     letter-spacing: 0.18em;
     color: var(--text-dim);
-    margin-bottom: 34px;
+    margin-bottom: 28px;
 }
 
 .marquee-stage {
@@ -358,17 +371,9 @@ nav .container {
     will-change: transform;
 }
 
-.track-left {
-    animation: scrollLeft 32s linear infinite;
-}
-
-.track-right {
-    animation: scrollRight 36s linear infinite;
-}
-
-.marquee-row:hover .marquee-track {
-    animation-play-state: paused;
-}
+.track-left { animation: scrollLeft 32s linear infinite; }
+.track-right { animation: scrollRight 36s linear infinite; }
+.marquee-row:hover .marquee-track { animation-play-state: paused; }
 
 .marquee-group {
     display: flex;
@@ -395,138 +400,27 @@ nav .container {
     filter: drop-shadow(0 0 18px rgba(34, 211, 238, 0.55));
 }
 
-.client-logo i {
-    color: var(--accent);
-    opacity: 0.85;
-    font-size: 1.1em;
-}
+.client-logo i { color: var(--accent); opacity: 0.85; font-size: 1.1em; }
+.logo-svg { height: 16px; width: auto; color: var(--accent); opacity: 0.85; flex-shrink: 0; }
+.client-logo em { font-style: normal; font-weight: 300; opacity: 0.8; }
+.client-logo b { color: rgba(34, 211, 238, 0.85); }
 
-.logo-svg {
-    height: 16px;
-    width: auto;
-    color: var(--accent);
-    opacity: 0.85;
-    flex-shrink: 0;
-}
-
-.client-logo em {
-    font-style: normal;
-    font-weight: 300;
-    opacity: 0.8;
-}
-
-.client-logo b {
-    color: rgba(34, 211, 238, 0.85);
-}
-
-/* Distinctive Tech Brand Typography */
-.logo-linux {
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    font-size: 2rem;
-    letter-spacing: 0.08em;
-}
-
-.logo-vmware {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: 2.15rem;
-    letter-spacing: -0.04em;
-}
-
-.logo-ms {
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
-    font-size: 1.85rem;
-    letter-spacing: -0.02em;
-}
-
-.logo-lenovo {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 900;
-    font-size: 2rem;
-    letter-spacing: -0.03em;
-}
-
-.logo-cisco {
-    flex-direction: column;
-    gap: 2px;
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: 1.65rem;
-    letter-spacing: 0.22em;
-    line-height: 1;
-}
-
-.logo-aws {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 800;
-    font-size: 1.95rem;
-    letter-spacing: 0.06em;
-}
-
-.logo-ps {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: 1.85rem;
-}
-
-.logo-py {
-    font-family: 'Inter', sans-serif;
-    font-weight: 600;
-    font-size: 1.85rem;
-}
-
-.logo-autopilot {
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
-    font-size: 1.7rem;
-}
-
-.logo-intune {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600;
-    font-size: 1.75rem;
-}
-
-.logo-ad {
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
-    font-size: 1.65rem;
-    letter-spacing: -0.01em;
-}
-
-.logo-blancco {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 800;
-    font-size: 1.75rem;
-    letter-spacing: 0.16em;
-}
-
-.logo-sec {
-    font-family: 'Syne', sans-serif;
-    font-weight: 700;
-    font-size: 1.7rem;
-}
-
-.logo-nessus {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 900;
-    font-size: 1.8rem;
-    letter-spacing: 0.14em;
-}
-
-.logo-github {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: 1.8rem;
-}
-
-.logo-bash {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600;
-    font-size: 1.7rem;
-}
+.logo-linux { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 2rem; letter-spacing: 0.08em; }
+.logo-vmware { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 2.15rem; letter-spacing: -0.04em; }
+.logo-ms { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 1.85rem; letter-spacing: -0.02em; }
+.logo-lenovo { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 2rem; letter-spacing: -0.03em; }
+.logo-cisco { flex-direction: column; gap: 2px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.65rem; letter-spacing: 0.22em; line-height: 1; }
+.logo-aws { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.95rem; letter-spacing: 0.06em; }
+.logo-ps { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.85rem; }
+.logo-py { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.85rem; }
+.logo-autopilot { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 1.7rem; }
+.logo-intune { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1.75rem; }
+.logo-ad { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 1.65rem; letter-spacing: -0.01em; }
+.logo-blancco { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.75rem; letter-spacing: 0.16em; }
+.logo-sec { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.7rem; }
+.logo-nessus { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.8rem; letter-spacing: 0.14em; }
+.logo-github { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.8rem; }
+.logo-bash { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1.7rem; }
 
 @keyframes scrollLeft {
     0% { transform: translateX(0); }
@@ -536,6 +430,192 @@ nav .container {
 @keyframes scrollRight {
     0% { transform: translateX(-50%); }
     100% { transform: translateX(0); }
+}
+
+/* ================= APPLE / LINEAR BENTO GRID ================= */
+.bento-section {
+    padding: 10px 20px 80px;
+}
+
+.bento-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.bento-header h2 {
+    font-size: clamp(1.7rem, 4vw, 2.2rem);
+    margin-bottom: 6px;
+}
+
+.bento-header p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.bento-card {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.85) 0%, rgba(9, 15, 29, 0.9) 100%);
+    border: 1px solid var(--border-subtle);
+    border-radius: 18px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.bento-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-accent);
+    box-shadow: 0 14px 32px rgba(34, 211, 238, 0.1);
+}
+
+.bento-span-2 {
+    grid-column: span 2;
+}
+
+/* Signature Lenovo Red Accent Card */
+.bento-lenovo {
+    border-color: rgba(226, 35, 26, 0.35);
+    background: linear-gradient(135deg, rgba(226, 35, 26, 0.1) 0%, rgba(15, 23, 42, 0.88) 45%);
+}
+
+.bento-lenovo:hover {
+    border-color: rgba(226, 35, 26, 0.75);
+    box-shadow: 0 14px 34px rgba(226, 35, 26, 0.16);
+}
+
+.lenovo-tag {
+    display: inline-block;
+    background: var(--lenovo-red);
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+
+.bento-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.bento-meta {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    font-weight: 500;
+}
+
+.bento-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+}
+
+.bento-card h3 {
+    font-size: 1.28rem;
+    color: var(--text-main);
+    line-height: 1.3;
+}
+
+.bento-card p {
+    font-size: 0.93rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
+.bento-big-num {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--accent);
+    margin: 4px 0;
+}
+
+.bento-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.bento-pills span {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: rgba(34, 211, 238, 0.08);
+    border: 1px solid rgba(34, 211, 238, 0.22);
+    color: #BAE6FD;
+}
+
+.bento-link {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bento-lenovo .bento-link {
+    color: #F87171;
+}
+
+/* ================= FLOATING MOBILE BOTTOM NAV ================= */
+.mobile-bottom-nav {
+    display: none;
+}
+
+/* ================= TOAST NOTIFICATION ================= */
+.toast {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%) translateY(90px);
+    background: rgba(15, 23, 42, 0.96);
+    border: 1px solid var(--accent);
+    color: #F8FAFC;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 12px 32px rgba(2, 6, 23, 0.75), 0 0 20px rgba(34, 211, 238, 0.25);
+    backdrop-filter: blur(12px);
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+    white-space: nowrap;
+}
+
+.toast i {
+    color: #22C55E;
+    font-size: 1.05rem;
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
 }
 
 /* ================= INNER PAGES (EXPERIENCE, PROJECTS, CERTS) ================= */
@@ -676,6 +756,11 @@ nav .container {
     border-radius: 12px;
 }
 
+.exp-item.exp-lenovo {
+    border-left-color: var(--lenovo-red);
+    background: linear-gradient(135deg, rgba(226, 35, 26, 0.08) 0%, rgba(15, 23, 42, 0.84) 35%);
+}
+
 .exp-role {
     font-family: 'Space Grotesk', sans-serif;
     font-size: 1.35rem;
@@ -752,13 +837,17 @@ nav .container {
     filter: blur(40px);
 }
 
-.container, nav, header, section {
+.container, nav:not(.mobile-bottom-nav), header, section {
     position: relative;
     z-index: 2;
 }
 
 /* ================= MOBILE-FIRST OPTIMIZATION ================= */
 @media (max-width: 768px) {
+    body {
+        padding-bottom: 86px; /* Room for floating bottom nav */
+    }
+
     .mouse-glow {
         display: none;
     }
@@ -767,7 +856,7 @@ nav .container {
         display: inline-flex;
     }
 
-    nav:has(.nav-toggle) .nav-links {
+    nav:not(.mobile-bottom-nav):has(.nav-toggle) .nav-links {
         display: none;
         width: 100%;
         flex-direction: column;
@@ -778,18 +867,18 @@ nav .container {
         border-top: 1px solid var(--border-subtle);
     }
 
-    nav:has(.nav-toggle) .nav-links.open {
+    nav:not(.mobile-bottom-nav):has(.nav-toggle) .nav-links.open {
         display: flex;
     }
 
-    nav:has(.nav-toggle) .nav-links a {
+    nav:not(.mobile-bottom-nav):has(.nav-toggle) .nav-links a {
         padding: 10px 12px;
         border-radius: 8px;
         text-align: center;
         background: rgba(15, 23, 42, 0.55);
     }
 
-    nav:not(:has(.nav-toggle)) .nav-links {
+    nav:not(.mobile-bottom-nav):not(:has(.nav-toggle)) .nav-links {
         width: 100%;
         justify-content: center;
         flex-wrap: wrap;
@@ -799,8 +888,63 @@ nav .container {
 
     .primary-nav-btn {
         width: 100%;
-        text-align: center;
+        justify-content: center;
         margin-top: 4px;
+    }
+
+    /* Show Floating Bottom Dock on Phones */
+    .mobile-bottom-nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        position: fixed;
+        bottom: 14px;
+        left: 14px;
+        right: 14px;
+        height: 62px;
+        background: rgba(10, 18, 34, 0.92);
+        border: 1px solid rgba(34, 211, 238, 0.25);
+        border-radius: 18px;
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        box-shadow: 0 12px 32px rgba(2, 6, 23, 0.8);
+        z-index: 1500;
+        padding: 0 6px;
+    }
+
+    .mb-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        font-size: 0.68rem;
+        font-weight: 600;
+        color: var(--text-muted);
+        padding: 6px 10px;
+        border-radius: 12px;
+        flex: 1;
+    }
+
+    .mb-item i {
+        font-size: 1.08rem;
+    }
+
+    .mb-item.active {
+        color: var(--accent);
+        background: rgba(34, 211, 238, 0.1);
+    }
+
+    .mb-item.mb-highlight {
+        color: #070D19;
+        background: var(--accent);
+        max-width: 72px;
+    }
+
+    .toast {
+        bottom: 90px; /* Sit cleanly above mobile bottom dock */
+        font-size: 0.84rem;
+        padding: 10px 18px;
     }
 
     .hero {
@@ -832,11 +976,11 @@ nav .container {
     }
 
     .stat-num {
-        font-size: 1.15rem;
+        font-size: 1.05rem;
     }
 
     .stat-label {
-        font-size: 0.68rem;
+        font-size: 0.66rem;
     }
 
     .action-buttons {
@@ -852,7 +996,7 @@ nav .container {
     }
 
     .clients-section {
-        padding: 24px 0 64px;
+        padding: 20px 0 44px;
     }
 
     .marquee-stage {
@@ -870,6 +1014,18 @@ nav .container {
 
     .client-logo {
         font-size: 1.4rem !important;
+    }
+
+    .bento-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bento-span-2 {
+        grid-column: span 1;
+    }
+
+    .bento-card {
+        padding: 22px 20px;
     }
 
     .exp-item {
