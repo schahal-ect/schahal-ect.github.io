@@ -1,30 +1,38 @@
-/* NEW BIG CURSOR GLOW EFFECT */
 document.addEventListener("DOMContentLoaded", function () {
-    const glow = document.querySelector(".mouse-glow");
+    // Mobile Hamburger Menu Toggle
+    const navToggle = document.getElementById("navToggle");
+    const navLinks = document.getElementById("navLinks");
 
-    let mouseX = 0;
-    let mouseY = 0;
-    let glowX = 0;
-    let glowY = 0;
-
-    // Track mouse movement
-    window.addEventListener("mousemove", function (e) {
-        mouseX = e.clientX;
-        mouseY = e.clientY;
-    });
-
-    // Smooth animation function
-    function animateGlow() {
-        // This math makes the glow "lag" slightly behind the mouse for smoothness
-        glowX += (mouseX - glowX) * 0.1;
-        glowY += (mouseY - glowY) * 0.1;
-
-        // Update the position
-        glow.style.left = glowX + "px";
-        glow.style.top = glowY + "px";
-
-        requestAnimationFrame(animateGlow);
+    if (navToggle && navLinks) {
+        navToggle.addEventListener("click", function () {
+            const isOpen = navLinks.classList.toggle("open");
+            navToggle.innerHTML = isOpen
+                ? '<i class="fas fa-times"></i>'
+                : '<i class="fas fa-bars"></i>';
+        });
     }
 
-    animateGlow();
+    // Smooth Cursor Glow (Desktop pointer devices only)
+    const glow = document.querySelector(".mouse-glow");
+    if (glow && window.matchMedia("(pointer: fine)").matches) {
+        let mouseX = window.innerWidth / 2;
+        let mouseY = window.innerHeight / 2;
+        let glowX = mouseX;
+        let glowY = mouseY;
+
+        window.addEventListener("mousemove", function (e) {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+        });
+
+        function animateGlow() {
+            glowX += (mouseX - glowX) * 0.1;
+            glowY += (mouseY - glowY) * 0.1;
+            glow.style.left = glowX + "px";
+            glow.style.top = glowY + "px";
+            requestAnimationFrame(animateGlow);
+        }
+
+        animateGlow();
+    }
 });
