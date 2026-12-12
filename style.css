@@ -317,10 +317,11 @@ nav .container {
     box-shadow: 0 6px 18px rgba(34, 211, 238, 0.2);
 }
 
-/* ================= ROLLING CLIENT MARQUEE ================= */
+/* ================= DIAGONAL FLOATING CLIENT MARQUEE ================= */
 .clients-section {
-    padding: 28px 0 64px;
+    padding: 36px 0 84px;
     overflow: hidden;
+    position: relative;
 }
 
 .clients-eyebrow {
@@ -328,127 +329,271 @@ nav .container {
     font-size: 0.78rem;
     font-weight: 600;
     text-transform: uppercase;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.18em;
     color: var(--text-dim);
-    margin-bottom: 20px;
+    margin-bottom: 34px;
 }
 
-.marquee-wrapper {
+.marquee-stage {
     position: relative;
+    width: 108%;
+    margin-left: -4%;
+    transform: rotate(-2.5deg);
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    padding: 20px 0;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+}
+
+.marquee-row {
     width: 100%;
     overflow: hidden;
-    padding: 10px 0;
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
-    mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
 }
 
 .marquee-track {
     display: flex;
     width: max-content;
-    animation: marqueeScroll 42s linear infinite;
     will-change: transform;
 }
 
-.marquee-wrapper:hover .marquee-track {
+.track-left {
+    animation: scrollLeft 38s linear infinite;
+}
+
+.track-right {
+    animation: scrollRight 42s linear infinite;
+}
+
+.marquee-row:hover .marquee-track {
     animation-play-state: paused;
 }
 
 .marquee-group {
     display: flex;
     align-items: center;
-    gap: 14px;
-    padding-right: 14px;
+    gap: 54px;
+    padding-right: 54px;
 }
 
-/* Dark-navy filled logo badges with light-cyan outline */
-.client-badge {
+/* Borderless floating logos with subtle glow on hover */
+.client-logo {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
-    padding: 11px 20px;
-    border-radius: 12px;
-    background: linear-gradient(180deg, #0D1B34 0%, #091326 100%);
-    border: 1px solid rgba(34, 211, 238, 0.38);
-    color: #BAE6FD;
-    box-shadow:
-        inset 0 1px 0 rgba(34, 211, 238, 0.16),
-        0 4px 16px rgba(2, 6, 23, 0.55);
+    gap: 10px;
     white-space: nowrap;
-    transition: all 0.25s ease;
+    color: rgba(186, 230, 253, 0.58);
+    transition: color 0.3s ease, transform 0.3s ease, filter 0.3s ease;
+    cursor: default;
     user-select: none;
 }
 
-.client-badge:hover {
-    border-color: var(--accent);
+.client-logo:hover {
     color: #FFFFFF;
-    background: linear-gradient(180deg, #112445 0%, #0B1830 100%);
-    box-shadow:
-        inset 0 1px 0 rgba(34, 211, 238, 0.3),
-        0 0 20px rgba(34, 211, 238, 0.22);
-    transform: translateY(-2px);
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 18px rgba(34, 211, 238, 0.55));
 }
 
-.client-mark {
-    height: 17px;
+.logo-svg {
+    height: 22px;
     width: auto;
     color: var(--accent);
+    opacity: 0.85;
     flex-shrink: 0;
 }
 
-.client-badge small {
-    font-size: 0.72em;
+.client-logo small {
+    font-size: 0.55em;
     font-weight: 500;
-    opacity: 0.8;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.72;
+    margin-left: 3px;
 }
 
-.brand-kpmg {
+.client-logo em {
+    font-style: normal;
+    font-weight: 300;
+    opacity: 0.78;
+}
+
+/* Distinctive Brand Typography (Cohesive Monochrome-Cyan Palette) */
+.logo-kpmg {
+    flex-direction: column;
+    gap: 3px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 1.55rem;
+    letter-spacing: 0.14em;
+    line-height: 1;
+}
+
+.logo-kpmg .logo-svg {
+    height: 11px;
+}
+
+.logo-nvidia {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.7rem;
+    letter-spacing: 0.06em;
+}
+
+.logo-cisco {
+    flex-direction: column;
+    gap: 2px;
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
-    font-size: 1.05rem;
+    font-size: 1.45rem;
+    letter-spacing: 0.22em;
+    line-height: 1;
+}
+
+.logo-cisco .logo-svg {
+    height: 15px;
+}
+
+.logo-fifa {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 1.95rem;
+    letter-spacing: 0.12em;
+    font-style: italic;
+}
+
+.logo-telus {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 1.75rem;
+    letter-spacing: 0.18em;
+}
+
+.logo-merck {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.7rem;
+    letter-spacing: 0.1em;
+}
+
+.logo-iqvia {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1.65rem;
     letter-spacing: 0.12em;
 }
 
-.brand-cisco {
-    font-family: 'Space Grotesk', sans-serif;
+.logo-rockwell {
+    font-family: 'Inter', sans-serif;
     font-weight: 700;
-    font-size: 1rem;
-    letter-spacing: 0.16em;
+    font-size: 1.45rem;
+    letter-spacing: -0.02em;
 }
 
-.brand-fifa {
+.logo-ingram {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 1.5rem;
+    letter-spacing: 0.12em;
+}
+
+.logo-ingram b {
+    font-weight: 900;
+    color: rgba(34, 211, 238, 0.8);
+}
+
+.logo-techdata {
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
-    font-size: 1.1rem;
+    font-size: 1.5rem;
+    letter-spacing: -0.01em;
+}
+
+.logo-aecon {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 1.7rem;
+    letter-spacing: 0.1em;
+}
+
+.logo-multiplex {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: 0.2em;
+}
+
+.logo-grifols {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
     letter-spacing: 0.14em;
 }
 
-.brand-telus {
+.logo-technip {
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
-    font-size: 1.02rem;
-    letter-spacing: 0.08em;
+    font-size: 1.7rem;
+    letter-spacing: -0.03em;
 }
 
-.brand-bold {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: 0.96rem;
-    letter-spacing: 0.08em;
+.logo-footlocker {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.45rem;
+    letter-spacing: 0.02em;
 }
 
-.brand-clean {
+.logo-insight {
     font-family: 'Inter', sans-serif;
     font-weight: 600;
-    font-size: 0.92rem;
-    letter-spacing: 0.01em;
+    font-size: 1.45rem;
+    letter-spacing: -0.01em;
 }
 
-@keyframes marqueeScroll {
+.logo-oneschool {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+.logo-pearson {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.55rem;
+    letter-spacing: 0.16em;
+}
+
+.logo-frost {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: 1.55rem;
+    letter-spacing: 0.04em;
+}
+
+.logo-scaffold {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 1.55rem;
+    letter-spacing: 0.02em;
+}
+
+@keyframes scrollLeft {
     0% {
         transform: translateX(0);
     }
     100% {
         transform: translateX(-50%);
+    }
+}
+
+@keyframes scrollRight {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0);
     }
 }
 
@@ -681,7 +826,6 @@ nav .container {
         display: inline-flex;
     }
 
-    /* Collapsible drawer when hamburger toggle exists */
     nav:has(.nav-toggle) .nav-links {
         display: none;
         width: 100%;
@@ -704,7 +848,6 @@ nav .container {
         background: rgba(15, 23, 42, 0.55);
     }
 
-    /* Compact fallback for pages without toggle button yet */
     nav:not(:has(.nav-toggle)) .nav-links {
         width: 100%;
         justify-content: center;
@@ -768,16 +911,33 @@ nav .container {
     }
 
     .clients-section {
-        padding: 20px 0 48px;
+        padding: 24px 0 64px;
     }
 
-    .marquee-track {
+    .marquee-stage {
+        gap: 20px;
+        transform: rotate(-2deg);
+    }
+
+    .marquee-group {
+        gap: 36px;
+        padding-right: 36px;
+    }
+
+    .track-left {
+        animation-duration: 28s;
+    }
+
+    .track-right {
         animation-duration: 32s;
     }
 
-    .client-badge {
-        padding: 9px 15px;
-        border-radius: 10px;
+    .client-logo {
+        font-size: 1.25rem !important;
+    }
+
+    .logo-fifa {
+        font-size: 1.5rem !important;
     }
 
     .exp-item {
