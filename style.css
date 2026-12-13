@@ -363,6 +363,7 @@ nav:not(.mobile-bottom-nav) .container {
 .marquee-row {
     width: 100%;
     overflow: hidden;
+    display: flex;
 }
 
 .marquee-track {
@@ -371,8 +372,8 @@ nav:not(.mobile-bottom-nav) .container {
     will-change: transform;
 }
 
-.track-left { animation: scrollLeft 32s linear infinite; }
-.track-right { animation: scrollRight 36s linear infinite; }
+.track-left { animation: scrollLeft 64s linear infinite; }
+.track-right { animation: scrollRight 72s linear infinite; }
 .marquee-row:hover .marquee-track { animation-play-state: paused; }
 
 .marquee-group {
@@ -1009,8 +1010,8 @@ nav:not(.mobile-bottom-nav) .container {
         padding-right: 38px;
     }
 
-    .track-left { animation-duration: 24s; }
-    .track-right { animation-duration: 28s; }
+    .track-left { animation-duration: 48s; }
+    .track-right { animation-duration: 56s; }
 
     .client-logo {
         font-size: 1.4rem !important;
