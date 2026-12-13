@@ -632,6 +632,29 @@ nav:not(.mobile-bottom-nav) .container {
     color: var(--text-main);
 }
 
+.page-subtitle {
+    color: var(--text-muted);
+    margin-top: 8px;
+    font-size: 0.96rem;
+}
+
+.section-heading {
+    color: var(--accent);
+    margin-bottom: 20px;
+    font-size: 1.45rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sub-heading {
+    color: var(--text-main);
+    margin: 40px 0 20px;
+    font-size: 1.25rem;
+    border-left: 4px solid var(--accent);
+    padding-left: 14px;
+}
+
 .grid-layout {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -762,6 +785,69 @@ nav:not(.mobile-bottom-nav) .container {
     background: linear-gradient(135deg, rgba(226, 35, 26, 0.08) 0%, rgba(15, 23, 42, 0.84) 35%);
 }
 
+.exp-item.exp-seneca {
+    border-left-color: #DA291C;
+    background: linear-gradient(135deg, rgba(218, 41, 28, 0.08) 0%, rgba(15, 23, 42, 0.84) 35%);
+}
+
+.exp-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.exp-title-group .exp-company {
+    margin: 3px 0 0;
+}
+
+.brand-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 104px;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 0.98rem;
+    letter-spacing: 0.03em;
+    flex-shrink: 0;
+}
+
+.badge-lenovo {
+    background: var(--lenovo-red);
+    color: #FFFFFF;
+    box-shadow: 0 4px 16px rgba(226, 35, 26, 0.35);
+}
+
+.badge-moro {
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+    color: var(--accent);
+    border: 1px solid var(--border-accent);
+    letter-spacing: 0.1em;
+}
+
+.badge-seneca {
+    background: #DA291C;
+    color: #FFFFFF;
+    box-shadow: 0 4px 16px rgba(218, 41, 28, 0.3);
+}
+
+.brand-badge-img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #000000;
+    border: 1px solid var(--border-accent);
+    box-shadow: 0 4px 16px rgba(34, 211, 238, 0.2);
+    flex-shrink: 0;
+}
+
 .exp-role {
     font-family: 'Space Grotesk', sans-serif;
     font-size: 1.35rem;
@@ -775,6 +861,31 @@ nav:not(.mobile-bottom-nav) .container {
     margin: 4px 0 14px;
 }
 
+.exp-metrics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.metric-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #E2E8F0;
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid var(--border-subtle);
+    padding: 5px 11px;
+    border-radius: 999px;
+}
+
+.metric-chip i {
+    color: var(--accent);
+    font-size: 0.78rem;
+}
+
 .exp-list {
     padding-left: 18px;
     color: #CBD5E1;
@@ -783,6 +894,16 @@ nav:not(.mobile-bottom-nav) .container {
 
 .exp-list li {
     margin-bottom: 10px;
+}
+
+.exp-list li strong {
+    color: var(--text-main);
+}
+
+.exp-footer-pills {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border-subtle);
 }
 
 .skills-grid {
@@ -802,7 +923,7 @@ nav:not(.mobile-bottom-nav) .container {
 .skill-title {
     font-weight: 700;
     color: var(--accent);
-    margin-bottom: 8px;
+    margin-bottom: 10px;
     font-size: 1.02rem;
 }
 
