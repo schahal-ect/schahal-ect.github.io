@@ -3,81 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experience & Education | Saket Chahal</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Experience &amp; Education | Saket Chahal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;600;800;900&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
     <nav>
-        <div class="container">
-            <a href="index.html" class="nav-logo">Saket Chahal</a>
-            <div class="nav-links">
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo">Saket<span>.</span></a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <div class="nav-links" id="navLinks">
                 <a href="index.html">Home</a>
                 <a href="experience.html" class="active">Experience</a>
                 <a href="projects.html">Projects</a>
                 <a href="certifications.html">Certifications</a>
-                <a href="mailto:saketchahal13579@gmail.com" class="nav-btn-contact primary-nav-btn">Contact Me</a>
+                <button type="button" class="nav-btn-contact primary-nav-btn copy-email-btn" data-email="saketchahal13579@gmail.com">
+                    <i class="fas fa-copy"></i> Copy Email
+                </button>
             </div>
         </div>
     </nav>
 
     <section class="container">
         <div class="page-header">
-            <h2>Experience & Education</h2>
-            <p style="color: #94A3B8; margin-top: 10px;">My professional journey and academic background.</p>
+            <h2>Experience &amp; Education</h2>
+            <p class="page-subtitle">Enterprise endpoint engineering, automation, and academic honours.</p>
         </div>
 
-        <h3 style="color:#22D3EE; margin-bottom:20px; font-size:1.5rem;"><i class="fas fa-briefcase"></i> Work History</h3>
+        <h3 class="section-heading"><i class="fas fa-briefcase"></i> Work History</h3>
 
-        <div class="exp-item">
-            <div class="exp-role">L2 CFS Engineer (Client Fulfillment & Build Services)</div>
-            <div class="exp-company">Lenovo | Greater Toronto Area, ON | Jul 2026 – Present</div>
-            <ul class="exp-list">
-                <li>Executed Windows 11/10 OS builds, OS/Office patching, driver compliance remediation, and system configurations for <strong>70+ enterprise workstations daily</strong> across Big Four and Tier-1 clients, delivering a peak surge of <strong>400 compliant devices in 72 hours at 100% on-time SLA</strong>.</li>
-                <li>Partnered with client IT teams on live troubleshooting calls to resolve <strong>Windows Autopilot Pre-Provisioning</strong> failures, running PowerShell scripts to extract hardware hashes, remediate Group Tag mismatches, and validate device compliance sync.</li>
-                <li>Maintained custom Windows 11/10 base OS images and developed automated bootable USB utilities with <strong>PowerShell scripts</strong> to streamline OS patching, Office updates, driver/firmware remediation, and routine workstation maintenance.</li>
-                <li>Led <strong>Tier 2/3 technical escalations</strong> for client IT teams, Service Delivery Managers (SDMs), Service Management Office (SMO), and ServiceNow teams, isolating root causes of non-compliance (including VLAN/VPN blocks) and authoring corrective action reports.</li>
-                <li>Cleared a <strong>6-month backlog</strong> of overdue enterprise devices by locating pending assets, executing <strong>Blancco-certified sanitization</strong>, verifying erasure certificate-to-serial-number sync across internal systems and ServiceNow, and driving all delayed compliance orders to closure.</li>
-            </ul>
-        </div>
-
-        <div class="exp-item">
-            <div class="exp-role">Technical Operations Lead (Desktop & IT Support)</div>
-            <div class="exp-company">MoroEsports | Remote | Apr 2023 – Sep 2025</div>
-            <ul class="exp-list">
-                <li>Resolved Tier 1/Tier 2 Windows workstation, OS/Office patching, driver, VPN, and application issues for a remote team, maintaining a <strong>99% resolution rate</strong> with minimal user disruption.</li>
-                <li>Administered <strong>Microsoft 365 and Active Directory</strong> user and device lifecycles, enforcing MFA and security compliance policies across workstations.</li>
-                <li>Automated recurring compliance reporting and maintenance tasks using <strong>Python scripts and Excel macros</strong>, reducing manual administrative workload by 20%.</li>
-                <li>Authored Standard Operating Procedures (SOPs) for recurring workstation and software faults to streamline team support workflows.</li>
-            </ul>
-        </div>
-
-        <h3 style="color:#22D3EE; margin-bottom:20px; font-size:1.5rem; margin-top: 50px;"><i class="fas fa-graduation-cap"></i> Education</h3>
-
-        <div class="exp-item" style="border-left-color: #F4F4F4;">
-            <div class="exp-role">Computer Engineering Technology</div>
-            <div class="exp-company">Seneca Polytechnic | Toronto, ON | Graduated Dec 2025</div>
-            <div style="margin-bottom: 15px;">
-                <span style="background: rgba(34, 211, 238, 0.1); color: #22D3EE; padding: 4px 10px; border-radius: 4px; font-size: 0.9rem; font-weight: bold; border: 1px solid #22D3EE;">3.8 GPA (Honours)</span>
-                <span style="background: #334155; color: #fff; padding: 4px 10px; border-radius: 4px; font-size: 0.9rem; margin-left: 10px;">Advanced Diploma</span>
+        <!-- LENOVO -->
+        <div class="exp-item exp-lenovo">
+            <div class="exp-header">
+                <div class="brand-badge badge-lenovo">Lenovo</div>
+                <div class="exp-title-group">
+                    <div class="exp-role">L2 CFS Engineer (Client Fulfillment &amp; Build Services)</div>
+                    <div class="exp-company">Lenovo &bull; Greater Toronto Area, ON &bull; Jul 2026 &ndash; Present</div>
+                </div>
             </div>
+
+            <div class="exp-metrics">
+                <span class="metric-chip"><i class="fas fa-bolt"></i> 70+ Builds / Day</span>
+                <span class="metric-chip"><i class="fas fa-fire"></i> 400 Devices / 72h Surge</span>
+                <span class="metric-chip"><i class="fas fa-check-circle"></i> 100% On-Time SLA</span>
+                <span class="metric-chip"><i class="fas fa-shield-alt"></i> 6-Mo Backlog Cleared</span>
+            </div>
+
             <ul class="exp-list">
-                <li><strong>Relevant Coursework:</strong> Windows Server Administration, Cisco Networking (CCNA), Linux/Unix Systems, Cybersecurity, Cloud Computing (AWS).</li>
-                <li><strong>Capstone Project:</strong> Led the design of an AI-Powered Mobile Robot, managing both hardware PCB design and Python software orchestration.</li>
+                <li><strong>High-Volume Provisioning:</strong> Delivered Windows 11/10 OS builds, Office patching, and driver compliance for Big Four and Tier-1 clients, hitting 100% SLA during a 400-unit / 72-hour surge.</li>
+                <li><strong>Autopilot &amp; PowerShell Automation:</strong> Resolved live Windows Autopilot Pre-Provisioning failures, extracted hardware hashes, fixed Group Tag mismatches, and built automated bootable USB remediation tools.</li>
+                <li><strong>Tier 2/3 Escalations &amp; RCA:</strong> Partnered with client IT, SDMs, SMO, and ServiceNow teams to isolate VLAN/VPN compliance blocks and author corrective action reports.</li>
+                <li><strong>Certified Sanitization:</strong> Cleared a 6-month overdue device backlog using Blancco-certified erasure and verified serial-to-certificate sync across internal systems and ServiceNow.</li>
+            </ul>
+
+            <div class="bento-pills exp-footer-pills">
+                <span>Windows 11 / 10</span>
+                <span>Windows Autopilot</span>
+                <span>PowerShell</span>
+                <span>Microsoft Intune</span>
+                <span>Blancco</span>
+                <span>ServiceNow</span>
+            </div>
+        </div>
+
+        <!-- MOROESPORTS -->
+        <div class="exp-item">
+            <div class="exp-header">
+                <!-- To use a PNG logo instead, replace the div below with:
+                     <img src="assets/images/moroesports-logo.png" alt="MoroEsports" class="brand-badge-img"> -->
+                <div class="brand-badge badge-moro"><i class="fas fa-gamepad"></i> MORO</div>
+                <div class="exp-title-group">
+                    <div class="exp-role">Technical Operations Lead (Desktop &amp; IT Support)</div>
+                    <div class="exp-company">MoroEsports &bull; Remote &bull; Apr 2023 &ndash; Sep 2025</div>
+                </div>
+            </div>
+
+            <div class="exp-metrics">
+                <span class="metric-chip"><i class="fas fa-check-double"></i> 99% Resolution Rate</span>
+                <span class="metric-chip"><i class="fas fa-chart-line"></i> 20% Less Manual Admin</span>
+            </div>
+
+            <ul class="exp-list">
+                <li><strong>Tier 1/2 Desktop Support:</strong> Resolved Windows workstation, OS/Office patching, driver, VPN, and application issues for a remote team with minimal downtime.</li>
+                <li><strong>Identity &amp; Access Management:</strong> Administered Microsoft 365 and Active Directory user/device lifecycles, enforcing MFA and endpoint security policies.</li>
+                <li><strong>Workflow Automation &amp; SOPs:</strong> Automated recurring compliance reporting via Python and Excel macros (cutting manual work by 20%) and authored team troubleshooting SOPs.</li>
+            </ul>
+
+            <div class="bento-pills exp-footer-pills">
+                <span>Microsoft 365</span>
+                <span>Active Directory</span>
+                <span>Python</span>
+                <span>Excel Macros</span>
+                <span>VPN &amp; MFA</span>
+            </div>
+        </div>
+
+        <!-- EDUCATION -->
+        <h3 class="section-heading" style="margin-top: 52px;"><i class="fas fa-graduation-cap"></i> Education</h3>
+
+        <div class="exp-item exp-seneca">
+            <div class="exp-header">
+                <div class="brand-badge badge-seneca">Seneca</div>
+                <div class="exp-title-group">
+                    <div class="exp-role">Computer Engineering Technology</div>
+                    <div class="exp-company">Seneca Polytechnic &bull; Toronto, ON &bull; Graduated Dec 2025</div>
+                </div>
+            </div>
+
+            <div class="exp-metrics">
+                <span class="metric-chip"><i class="fas fa-award"></i> 3.8 GPA (Honours)</span>
+                <span class="metric-chip"><i class="fas fa-graduation-cap"></i> Advanced Diploma</span>
+            </div>
+
+            <ul class="exp-list">
+                <li><strong>Core Coursework:</strong> Windows Server Administration, Cisco Networking (CCNA), Linux/Unix Systems, Cybersecurity, and AWS Cloud Computing.</li>
+                <li><strong>Capstone Project:</strong> Led hardware PCB design and Python software orchestration for an AI-Powered Autonomous Mobile Robot.</li>
             </ul>
         </div>
 
-        <h4 style="color:#F4F4F4; margin: 40px 0 20px; font-size: 1.3rem; border-left: 4px solid #22D3EE; padding-left: 15px;">Academic Honours & Awards</h4>
-        
+        <!-- ACADEMIC HONOURS -->
+        <h4 class="sub-heading">Academic Honours &amp; Awards</h4>
+
         <div class="grid-layout">
-            
             <div class="card">
                 <img src="assets/images/awards/honours-fall25.png" alt="President's Honour List Fall 2025" class="card-img award-img-fit">
                 <div class="card-body">
-                    <div class="card-title">President’s Honour List</div>
-                    <div class="exp-company" style="color: #22D3EE;">Fall 2025 (Seneca Polytechnic)</div>
-                    <p class="card-desc">Awarded for outstanding academic achievement. Recognized for maintaining a <strong>perfect 4.0 GPA</strong> and academic excellence in the Computer Engineering Technology program.</p>
+                    <div class="card-title">President&rsquo;s Honour List</div>
+                    <div class="exp-company" style="color: #22D3EE;">Fall 2025 &bull; Seneca Polytechnic</div>
+                    <p class="card-desc">Recognized for maintaining a <strong>perfect 4.0 GPA</strong> and academic excellence in the Computer Engineering Technology program.</p>
                     <a href="assets/reports/awards/honour-fall25.pdf" target="_blank" class="card-btn btn-report">View Award (PDF)</a>
                 </div>
             </div>
@@ -85,39 +146,78 @@
             <div class="card">
                 <img src="assets/images/awards/honours-summer24.png" alt="President's Honour List Summer 2024" class="card-img award-img-fit">
                 <div class="card-body">
-                    <div class="card-title">President’s Honour List</div>
-                    <div class="exp-company" style="color: #22D3EE;">Summer 2024 (Seneca Polytechnic)</div>
-                    <p class="card-desc">Achieved placement on the Honour List for outstanding academic excellence. Demonstrated proficiency in SDLC, Object-Oriented Programming, and Data Analytics.</p>
+                    <div class="card-title">President&rsquo;s Honour List</div>
+                    <div class="exp-company" style="color: #22D3EE;">Summer 2024 &bull; Seneca Polytechnic</div>
+                    <p class="card-desc">Recognized for academic excellence across SDLC, Object-Oriented Programming, and Data Analytics.</p>
                     <a href="assets/reports/awards/honour-summer24.pdf" target="_blank" class="card-btn btn-report">View Award (PDF)</a>
                 </div>
             </div>
-
         </div>
 
-        <h3 style="color:#22D3EE; margin-bottom:20px; font-size:1.5rem; margin-top: 50px;"><i class="fas fa-tools"></i> Technical Toolbelt</h3>
-        
+        <!-- TECHNICAL TOOLBELT -->
+        <h3 class="section-heading" style="margin-top: 20px;"><i class="fas fa-tools"></i> Technical Toolbelt</h3>
+
         <div class="skills-grid">
             <div class="skill-card">
-                <div class="skill-title"><i class="fab fa-windows"></i> Workstation & Patch Mgmt</div>
-                <div class="skill-list">Windows 11 / 10 (OS Upgrades, Patching, Driver & Firmware Mgmt), Microsoft 365 / Office Patching, OS Image Customization</div>
+                <div class="skill-title"><i class="fab fa-windows"></i> Workstation &amp; Patch Mgmt</div>
+                <div class="bento-pills">
+                    <span>Windows 11 / 10</span>
+                    <span>OS Patching</span>
+                    <span>Drivers &amp; Firmware</span>
+                    <span>Microsoft 365</span>
+                    <span>Base OS Images</span>
+                </div>
             </div>
             <div class="skill-card">
-                <div class="skill-title"><i class="fas fa-laptop-medical"></i> Endpoint & Compliance</div>
-                <div class="skill-list">Windows Autopilot (Hardware Hashes, Group Tags, Pre-Provisioning), Microsoft Intune, Active Directory (GPO), Blancco Data Sanitization</div>
+                <div class="skill-title"><i class="fas fa-laptop-medical"></i> Endpoint &amp; Compliance</div>
+                <div class="bento-pills">
+                    <span>Windows Autopilot</span>
+                    <span>Microsoft Intune</span>
+                    <span>Active Directory</span>
+                    <span>GPO</span>
+                    <span>Blancco Sanitization</span>
+                </div>
             </div>
             <div class="skill-card">
-                <div class="skill-title"><i class="fas fa-code"></i> Automation & Reporting</div>
-                <div class="skill-list">PowerShell (Compliance Scripting, Maintenance Automation), Excel (Power Query, Macros), Python, Bootable USB Remediation Media</div>
+                <div class="skill-title"><i class="fas fa-code"></i> Automation &amp; Reporting</div>
+                <div class="bento-pills">
+                    <span>PowerShell</span>
+                    <span>Python</span>
+                    <span>Excel Power Query</span>
+                    <span>Macros</span>
+                    <span>USB Remediation</span>
+                </div>
             </div>
             <div class="skill-card">
-                <div class="skill-title"><i class="fas fa-network-wired"></i> Troubleshooting & Enterprise</div>
-                <div class="skill-list">ServiceNow, Root Cause Analysis (RCA), VLAN/VPN Diagnostics, TCP/IP, DNS, DHCP, VMware, RDP, TeamViewer</div>
+                <div class="skill-title"><i class="fas fa-network-wired"></i> Troubleshooting &amp; Enterprise</div>
+                <div class="bento-pills">
+                    <span>ServiceNow</span>
+                    <span>Root Cause Analysis</span>
+                    <span>VLAN / VPN</span>
+                    <span>TCP/IP &amp; DNS</span>
+                    <span>VMware &amp; RDP</span>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- FLOATING MOBILE BOTTOM NAV -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+        <a href="index.html" class="mb-item"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="experience.html" class="mb-item active"><i class="fas fa-briefcase"></i><span>Exp</span></a>
+        <a href="projects.html" class="mb-item"><i class="fas fa-layer-group"></i><span>Projects</span></a>
+        <a href="certifications.html" class="mb-item"><i class="fas fa-certificate"></i><span>Certs</span></a>
+        <a href="assets/resume.pdf?v=2" target="_blank" class="mb-item mb-highlight"><i class="fas fa-file-pdf"></i><span>Resume</span></a>
+    </nav>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast" role="status" aria-live="polite">
+        <i class="fas fa-check-circle"></i>
+        <span>Email copied to clipboard!</span>
+    </div>
+
     <div class="mouse-glow"></div>
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
 
 </body>
 </html>
