@@ -1048,8 +1048,11 @@ nav:not(.mobile-bottom-nav) .container {
         flex: 1;
     }
 
-    .mb-item i {
+    .mb-item i,
+    .mb-item svg {
         font-size: 1.08rem;
+        width: 18px;
+        height: 18px;
     }
 
     .mb-item.active {
@@ -1058,9 +1061,16 @@ nav:not(.mobile-bottom-nav) .container {
     }
 
     .mb-item.mb-highlight {
-        color: #070D19;
-        background: var(--accent);
-        max-width: 72px;
+        color: var(--text-muted);
+        background: transparent;
+        max-width: none;
+        box-shadow: none;
+    }
+
+    .mb-item.mb-highlight:hover,
+    .mb-item.mb-highlight.active {
+        color: var(--accent);
+        background: rgba(34, 211, 238, 0.1);
     }
 
     .toast {
