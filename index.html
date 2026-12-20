@@ -3,13 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Saket Chahal — IT Support & Endpoint Engineer in Toronto specializing in Windows 11/10 builds, Windows Autopilot, Microsoft Intune, patch remediation, and PowerShell automation.">
+    <meta name="description" content="Saket Chahal — IT Support &amp; Endpoint Engineer in Toronto specializing in Windows 11/10 builds, Windows Autopilot, Microsoft Intune, patch remediation, and PowerShell automation.">
     <title>Saket Chahal | IT Support &amp; Endpoint Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;600;800;900&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css?v=7">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;600;800;900&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;600;800;900&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </noscript>
 </head>
 <body>
 
@@ -33,236 +37,238 @@
         </div>
     </nav>
 
-    <header class="hero">
-        <div class="container">
+    <main>
+        <header class="hero">
+            <div class="container">
 
-            <div class="status-pill">
-                <span class="status-dot"></span>
-                L2 CFS Engineer @ Lenovo &bull; Greater Toronto Area
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    L2 CFS Engineer @ Lenovo &bull; Greater Toronto Area
+                </div>
+
+                <div class="profile-img-container">
+                    <img src="assets/images/profile/profile-pic.jpeg" alt="Saket Chahal" class="profile-img" width="148" height="148" fetchpriority="high">
+                </div>
+
+                <h1>Saket Chahal</h1>
+                <p class="tagline">IT Support &amp; Endpoint Engineer &bull; Autopilot &amp; Intune &bull; PowerShell Automation</p>
+
+                <p class="bio">
+                    IT Support Engineer with 3+ years of experience in enterprise Windows 11/10 administration,
+                    Autopilot provisioning, OS/driver patching, and Tier 2/3 escalation support across Big Four
+                    and Tier-1 enterprise environments.
+                </p>
+
+                <div class="stats-strip">
+                    <div class="stat-box">
+                        <span class="stat-num">400 in 72h</span>
+                        <span class="stat-label">Devices Provisioned</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">On-Time SLA</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">3+ Yrs</span>
+                        <span class="stat-label">Enterprise IT</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="assets/resume.pdf?v=2" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="experience.html" class="btn btn-outline">Experience</a>
+                    <a href="projects.html" class="btn btn-outline">Projects</a>
+                </div>
+
+                <div class="social-icons-row">
+                    <button type="button" class="social-icon copy-email-btn" data-email="saket@saketchahal.com" title="Copy Email" aria-label="Copy Email"><i class="fas fa-envelope"></i></button>
+                    <a href="tel:+14375662106" class="social-icon" title="+1 (437) 566-2106" aria-label="Phone"><i class="fas fa-phone"></i></a>
+                    <a href="https://linkedin.com/in/saket-chahal-3a478625b" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/schahal-ect" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- DIAGONAL FLOATING TECH STACK MARQUEE -->
+        <section class="clients-section" aria-label="Core Technologies & Platforms">
+            <div class="container">
+                <p class="clients-eyebrow">Core Platforms &amp; Engineering Stack</p>
             </div>
 
-            <div class="profile-img-container">
-                <img src="assets/images/profile/profile-pic.jpeg" alt="Saket Chahal" class="profile-img">
+            <div class="marquee-stage">
+
+                <!-- ROW 1: Glides Right to Left -->
+                <div class="marquee-row">
+                    <div class="marquee-track track-left">
+                        <div class="marquee-group">
+                            <div class="client-logo logo-linux"><i class="fab fa-linux"></i><span>LINUX</span></div>
+                            <div class="client-logo logo-vmware"><span>vmware</span></div>
+                            <div class="client-logo logo-ms"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
+                            <div class="client-logo logo-lenovo"><span>Lenovo</span></div>
+                            <div class="client-logo logo-cisco">
+                                <svg class="logo-svg" viewBox="0 0 36 18" fill="none">
+                                    <path d="M3 13V9M8 15V5M13 17V2M18 15V5M23 17V2M28 15V5M33 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                <span>CISCO</span>
+                            </div>
+                            <div class="client-logo logo-aws"><i class="fab fa-aws"></i><span>AWS</span></div>
+                            <div class="client-logo logo-ps"><i class="fas fa-terminal"></i><span>PowerShell</span></div>
+                            <div class="client-logo logo-py"><i class="fab fa-python"></i><span>Python</span></div>
+
+                            <div class="client-logo logo-linux"><i class="fab fa-linux"></i><span>LINUX</span></div>
+                            <div class="client-logo logo-vmware"><span>vmware</span></div>
+                            <div class="client-logo logo-ms"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
+                            <div class="client-logo logo-lenovo"><span>Lenovo</span></div>
+                            <div class="client-logo logo-cisco">
+                                <svg class="logo-svg" viewBox="0 0 36 18" fill="none">
+                                    <path d="M3 13V9M8 15V5M13 17V2M18 15V5M23 17V2M28 15V5M33 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                <span>CISCO</span>
+                            </div>
+                            <div class="client-logo logo-aws"><i class="fab fa-aws"></i><span>AWS</span></div>
+                            <div class="client-logo logo-ps"><i class="fas fa-terminal"></i><span>PowerShell</span></div>
+                            <div class="client-logo logo-py"><i class="fab fa-python"></i><span>Python</span></div>
+                        </div>
+
+                        <div class="marquee-group" aria-hidden="true">
+                            <div class="client-logo logo-linux"><i class="fab fa-linux"></i><span>LINUX</span></div>
+                            <div class="client-logo logo-vmware"><span>vmware</span></div>
+                            <div class="client-logo logo-ms"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
+                            <div class="client-logo logo-lenovo"><span>Lenovo</span></div>
+                            <div class="client-logo logo-cisco">
+                                <svg class="logo-svg" viewBox="0 0 36 18" fill="none">
+                                    <path d="M3 13V9M8 15V5M13 17V2M18 15V5M23 17V2M28 15V5M33 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                <span>CISCO</span>
+                            </div>
+                            <div class="client-logo logo-aws"><i class="fab fa-aws"></i><span>AWS</span></div>
+                            <div class="client-logo logo-ps"><i class="fas fa-terminal"></i><span>PowerShell</span></div>
+                            <div class="client-logo logo-py"><i class="fab fa-python"></i><span>Python</span></div>
+
+                            <div class="client-logo logo-linux"><i class="fab fa-linux"></i><span>LINUX</span></div>
+                            <div class="client-logo logo-vmware"><span>vmware</span></div>
+                            <div class="client-logo logo-ms"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
+                            <div class="client-logo logo-lenovo"><span>Lenovo</span></div>
+                            <div class="client-logo logo-cisco">
+                                <svg class="logo-svg" viewBox="0 0 36 18" fill="none">
+                                    <path d="M3 13V9M8 15V5M13 17V2M18 15V5M23 17V2M28 15V5M33 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                <span>CISCO</span>
+                            </div>
+                            <div class="client-logo logo-aws"><i class="fab fa-aws"></i><span>AWS</span></div>
+                            <div class="client-logo logo-ps"><i class="fas fa-terminal"></i><span>PowerShell</span></div>
+                            <div class="client-logo logo-py"><i class="fab fa-python"></i><span>Python</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROW 2: Glides Left to Right -->
+                <div class="marquee-row">
+                    <div class="marquee-track track-right">
+                        <div class="marquee-group">
+                            <div class="client-logo logo-autopilot"><i class="fab fa-windows"></i><span>Windows <em>Autopilot</em></span></div>
+                            <div class="client-logo logo-intune"><span>Microsoft <b>Intune</b></span></div>
+                            <div class="client-logo logo-ad"><span>Active Directory</span></div>
+                            <div class="client-logo logo-blancco"><span>BLANCCO</span></div>
+                            <div class="client-logo logo-sec"><span>Security Onion</span></div>
+                            <div class="client-logo logo-nessus"><span>NESSUS</span></div>
+                            <div class="client-logo logo-github"><i class="fab fa-github"></i><span>GitHub</span></div>
+                            <div class="client-logo logo-bash"><i class="fas fa-code"></i><span>Bash &amp; SQL</span></div>
+
+                            <div class="client-logo logo-autopilot"><i class="fab fa-windows"></i><span>Windows <em>Autopilot</em></span></div>
+                            <div class="client-logo logo-intune"><span>Microsoft <b>Intune</b></span></div>
+                            <div class="client-logo logo-ad"><span>Active Directory</span></div>
+                            <div class="client-logo logo-blancco"><span>BLANCCO</span></div>
+                            <div class="client-logo logo-sec"><span>Security Onion</span></div>
+                            <div class="client-logo logo-nessus"><span>NESSUS</span></div>
+                            <div class="client-logo logo-github"><i class="fab fa-github"></i><span>GitHub</span></div>
+                            <div class="client-logo logo-bash"><i class="fas fa-code"></i><span>Bash &amp; SQL</span></div>
+                        </div>
+
+                        <div class="marquee-group" aria-hidden="true">
+                            <div class="client-logo logo-autopilot"><i class="fab fa-windows"></i><span>Windows <em>Autopilot</em></span></div>
+                            <div class="client-logo logo-intune"><span>Microsoft <b>Intune</b></span></div>
+                            <div class="client-logo logo-ad"><span>Active Directory</span></div>
+                            <div class="client-logo logo-blancco"><span>BLANCCO</span></div>
+                            <div class="client-logo logo-sec"><span>Security Onion</span></div>
+                            <div class="client-logo logo-nessus"><span>NESSUS</span></div>
+                            <div class="client-logo logo-github"><i class="fab fa-github"></i><span>GitHub</span></div>
+                            <div class="client-logo logo-bash"><i class="fas fa-code"></i><span>Bash &amp; SQL</span></div>
+
+                            <div class="client-logo logo-autopilot"><i class="fab fa-windows"></i><span>Windows <em>Autopilot</em></span></div>
+                            <div class="client-logo logo-intune"><span>Microsoft <b>Intune</b></span></div>
+                            <div class="client-logo logo-ad"><span>Active Directory</span></div>
+                            <div class="client-logo logo-blancco"><span>BLANCCO</span></div>
+                            <div class="client-logo logo-sec"><span>Security Onion</span></div>
+                            <div class="client-logo logo-nessus"><span>NESSUS</span></div>
+                            <div class="client-logo logo-github"><i class="fab fa-github"></i><span>GitHub</span></div>
+                            <div class="client-logo logo-bash"><i class="fas fa-code"></i><span>Bash &amp; SQL</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- APPLE / LINEAR STYLE BENTO GRID -->
+        <section class="bento-section container">
+            <div class="bento-header">
+                <h2>Engineering Snapshot</h2>
+                <p>High-impact enterprise delivery, automation, and security engineering at a glance.</p>
             </div>
 
-            <h1>Saket Chahal</h1>
-            <p class="tagline">IT Support &amp; Endpoint Engineer &bull; Autopilot &amp; Intune &bull; PowerShell Automation</p>
+            <div class="bento-grid">
 
-            <p class="bio">
-                IT Support Engineer with 3+ years of experience in enterprise Windows 11/10 administration,
-                Autopilot provisioning, OS/driver patching, and Tier 2/3 escalation support across Big Four
-                and Tier-1 enterprise environments.
-            </p>
-
-            <div class="stats-strip">
-                <div class="stat-box">
-                    <span class="stat-num">400 in 72h</span>
-                    <span class="stat-label">Devices Provisioned</span>
-                </div>
-                <div class="stat-box">
-                    <span class="stat-num">100%</span>
-                    <span class="stat-label">On-Time SLA</span>
-                </div>
-                <div class="stat-box">
-                    <span class="stat-num">3+ Yrs</span>
-                    <span class="stat-label">Enterprise IT</span>
-                </div>
-            </div>
-
-            <div class="action-buttons">
-                <a href="assets/resume.pdf?v=2" target="_blank" class="btn btn-primary">
-                    <i class="fas fa-download"></i> Download Resume
+                <!-- Card 1: Current Role (Lenovo Accent) -->
+                <a href="experience.html" class="bento-card bento-span-2 bento-lenovo">
+                    <div class="bento-top">
+                        <span class="lenovo-tag">Lenovo</span>
+                        <span class="bento-meta">Jul 2026 &ndash; Present</span>
+                    </div>
+                    <h3>L2 CFS Engineer &mdash; Client Fulfillment &amp; Build Services</h3>
+                    <p>Delivering enterprise Windows 11/10 OS builds, Autopilot Pre-Provisioning troubleshooting, custom PowerShell remediation utilities, and Tier 2/3 escalations for Big Four &amp; Tier-1 clients.</p>
+                    <span class="bento-link">View Full Experience <i class="fas fa-arrow-right"></i></span>
                 </a>
-                <a href="experience.html" class="btn btn-outline">Experience</a>
-                <a href="projects.html" class="btn btn-outline">Projects</a>
-            </div>
 
-            <div class="social-icons-row">
-                <button type="button" class="social-icon copy-email-btn" data-email="saket@saketchahal.com" title="Copy Email" aria-label="Copy Email"><i class="fas fa-envelope"></i></button>
-                <a href="tel:+14375662106" class="social-icon" title="+1 (437) 566-2106" aria-label="Phone"><i class="fas fa-phone"></i></a>
-                <a href="https://linkedin.com/in/saket-chahal-3a478625b" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/schahal-ect" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            </div>
+                <!-- Card 2: Signature Metric -->
+                <div class="bento-card bento-metric">
+                    <span class="bento-eyebrow">Backlog &amp; Compliance</span>
+                    <div class="bento-big-num">6-Mo</div>
+                    <p>Overdue enterprise device backlog cleared via <strong>Blancco</strong> certified sanitization and full serial-to-certificate sync.</p>
+                </div>
 
-        </div>
-    </header>
-
-    <!-- DIAGONAL FLOATING TECH STACK MARQUEE -->
-    <section class="clients-section" aria-label="Core Technologies & Platforms">
-        <div class="container">
-            <p class="clients-eyebrow">Core Platforms &amp; Engineering Stack</p>
-        </div>
-
-        <div class="marquee-stage">
-
-            <!-- ROW 1: Glides Right to Left -->
-            <div class="marquee-row">
-                <div class="marquee-track track-left">
-                    <div class="marquee-group">
-                        <div class="client-logo logo-linux"><i class="fab fa-linux"></i><span>LINUX</span></div>
-                        <div class="client-logo logo-vmware"><span>vmware</span></div>
-                        <div class="client-logo logo-ms"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
-                        <div class="client-logo logo-lenovo"><span>Lenovo</span></div>
-                        <div class="client-logo logo-cisco">
-                            <svg class="logo-svg" viewBox="0 0 36 18" fill="none">
-                                <path d="M3 13V9M8 15V5M13 17V2M18 15V5M23 17V2M28 15V5M33 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
-                            <span>CISCO</span>
-                        </div>
-                        <div class="client-logo logo-aws"><i class="fab fa-aws"></i><span>AWS</span></div>
-                        <div class="client-logo logo-ps"><i class="fas fa-terminal"></i><span>PowerShell</span></div>
-                        <div class="client-logo logo-py"><i class="fab fa-python"></i><span>Python</span></div>
-
-                        <div class="client-logo logo-linux"><i class="fab fa-linux"></i><span>LINUX</span></div>
-                        <div class="client-logo logo-vmware"><span>vmware</span></div>
-                        <div class="client-logo logo-ms"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
-                        <div class="client-logo logo-lenovo"><span>Lenovo</span></div>
-                        <div class="client-logo logo-cisco">
-                            <svg class="logo-svg" viewBox="0 0 36 18" fill="none">
-                                <path d="M3 13V9M8 15V5M13 17V2M18 15V5M23 17V2M28 15V5M33 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
-                            <span>CISCO</span>
-                        </div>
-                        <div class="client-logo logo-aws"><i class="fab fa-aws"></i><span>AWS</span></div>
-                        <div class="client-logo logo-ps"><i class="fas fa-terminal"></i><span>PowerShell</span></div>
-                        <div class="client-logo logo-py"><i class="fab fa-python"></i><span>Python</span></div>
-                    </div>
-
-                    <div class="marquee-group" aria-hidden="true">
-                        <div class="client-logo logo-linux"><i class="fab fa-linux"></i><span>LINUX</span></div>
-                        <div class="client-logo logo-vmware"><span>vmware</span></div>
-                        <div class="client-logo logo-ms"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
-                        <div class="client-logo logo-lenovo"><span>Lenovo</span></div>
-                        <div class="client-logo logo-cisco">
-                            <svg class="logo-svg" viewBox="0 0 36 18" fill="none">
-                                <path d="M3 13V9M8 15V5M13 17V2M18 15V5M23 17V2M28 15V5M33 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
-                            <span>CISCO</span>
-                        </div>
-                        <div class="client-logo logo-aws"><i class="fab fa-aws"></i><span>AWS</span></div>
-                        <div class="client-logo logo-ps"><i class="fas fa-terminal"></i><span>PowerShell</span></div>
-                        <div class="client-logo logo-py"><i class="fab fa-python"></i><span>Python</span></div>
-
-                        <div class="client-logo logo-linux"><i class="fab fa-linux"></i><span>LINUX</span></div>
-                        <div class="client-logo logo-vmware"><span>vmware</span></div>
-                        <div class="client-logo logo-ms"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
-                        <div class="client-logo logo-lenovo"><span>Lenovo</span></div>
-                        <div class="client-logo logo-cisco">
-                            <svg class="logo-svg" viewBox="0 0 36 18" fill="none">
-                                <path d="M3 13V9M8 15V5M13 17V2M18 15V5M23 17V2M28 15V5M33 13V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
-                            <span>CISCO</span>
-                        </div>
-                        <div class="client-logo logo-aws"><i class="fab fa-aws"></i><span>AWS</span></div>
-                        <div class="client-logo logo-ps"><i class="fas fa-terminal"></i><span>PowerShell</span></div>
-                        <div class="client-logo logo-py"><i class="fab fa-python"></i><span>Python</span></div>
+                <!-- Card 3: Core Stack Pills -->
+                <div class="bento-card">
+                    <span class="bento-eyebrow">Daily Toolbelt</span>
+                    <h3>Endpoint &amp; Automation</h3>
+                    <div class="bento-pills">
+                        <span>Windows Autopilot</span>
+                        <span>Intune</span>
+                        <span>PowerShell</span>
+                        <span>Active Directory</span>
+                        <span>Blancco</span>
+                        <span>Linux</span>
+                        <span>Cisco CCNA</span>
                     </div>
                 </div>
-            </div>
 
-            <!-- ROW 2: Glides Left to Right -->
-            <div class="marquee-row">
-                <div class="marquee-track track-right">
-                    <div class="marquee-group">
-                        <div class="client-logo logo-autopilot"><i class="fab fa-windows"></i><span>Windows <em>Autopilot</em></span></div>
-                        <div class="client-logo logo-intune"><span>Microsoft <b>Intune</b></span></div>
-                        <div class="client-logo logo-ad"><span>Active Directory</span></div>
-                        <div class="client-logo logo-blancco"><span>BLANCCO</span></div>
-                        <div class="client-logo logo-sec"><span>Security Onion</span></div>
-                        <div class="client-logo logo-nessus"><span>NESSUS</span></div>
-                        <div class="client-logo logo-github"><i class="fab fa-github"></i><span>GitHub</span></div>
-                        <div class="client-logo logo-bash"><i class="fas fa-code"></i><span>Bash &amp; SQL</span></div>
-
-                        <div class="client-logo logo-autopilot"><i class="fab fa-windows"></i><span>Windows <em>Autopilot</em></span></div>
-                        <div class="client-logo logo-intune"><span>Microsoft <b>Intune</b></span></div>
-                        <div class="client-logo logo-ad"><span>Active Directory</span></div>
-                        <div class="client-logo logo-blancco"><span>BLANCCO</span></div>
-                        <div class="client-logo logo-sec"><span>Security Onion</span></div>
-                        <div class="client-logo logo-nessus"><span>NESSUS</span></div>
-                        <div class="client-logo logo-github"><i class="fab fa-github"></i><span>GitHub</span></div>
-                        <div class="client-logo logo-bash"><i class="fas fa-code"></i><span>Bash &amp; SQL</span></div>
+                <!-- Card 4: Featured Projects -->
+                <a href="projects.html" class="bento-card bento-span-2">
+                    <div class="bento-top">
+                        <span class="bento-eyebrow">Featured Engineering</span>
+                        <span class="bento-meta">6 Documented Projects</span>
                     </div>
+                    <h3>SOC Attack &amp; Defense Sim &bull; AI Autonomous Robot &bull; AWS FinOps</h3>
+                    <p>Hands-on labs covering Purple Team endpoint remediation (Security Onion, Nessus, Sysmon/Zeek), ROS 2 robotics, and 80% AWS infrastructure cost optimization.</p>
+                    <span class="bento-link">Explore Projects <i class="fas fa-arrow-right"></i></span>
+                </a>
 
-                    <div class="marquee-group" aria-hidden="true">
-                        <div class="client-logo logo-autopilot"><i class="fab fa-windows"></i><span>Windows <em>Autopilot</em></span></div>
-                        <div class="client-logo logo-intune"><span>Microsoft <b>Intune</b></span></div>
-                        <div class="client-logo logo-ad"><span>Active Directory</span></div>
-                        <div class="client-logo logo-blancco"><span>BLANCCO</span></div>
-                        <div class="client-logo logo-sec"><span>Security Onion</span></div>
-                        <div class="client-logo logo-nessus"><span>NESSUS</span></div>
-                        <div class="client-logo logo-github"><i class="fab fa-github"></i><span>GitHub</span></div>
-                        <div class="client-logo logo-bash"><i class="fas fa-code"></i><span>Bash &amp; SQL</span></div>
-
-                        <div class="client-logo logo-autopilot"><i class="fab fa-windows"></i><span>Windows <em>Autopilot</em></span></div>
-                        <div class="client-logo logo-intune"><span>Microsoft <b>Intune</b></span></div>
-                        <div class="client-logo logo-ad"><span>Active Directory</span></div>
-                        <div class="client-logo logo-blancco"><span>BLANCCO</span></div>
-                        <div class="client-logo logo-sec"><span>Security Onion</span></div>
-                        <div class="client-logo logo-nessus"><span>NESSUS</span></div>
-                        <div class="client-logo logo-github"><i class="fab fa-github"></i><span>GitHub</span></div>
-                        <div class="client-logo logo-bash"><i class="fas fa-code"></i><span>Bash &amp; SQL</span></div>
-                    </div>
-                </div>
             </div>
-
-        </div>
-    </section>
-
-    <!-- APPLE / LINEAR STYLE BENTO GRID -->
-    <section class="bento-section container">
-        <div class="bento-header">
-            <h2>Engineering Snapshot</h2>
-            <p>High-impact enterprise delivery, automation, and security engineering at a glance.</p>
-        </div>
-
-        <div class="bento-grid">
-
-            <!-- Card 1: Current Role (Lenovo Accent) -->
-            <a href="experience.html" class="bento-card bento-span-2 bento-lenovo">
-                <div class="bento-top">
-                    <span class="lenovo-tag">Lenovo</span>
-                    <span class="bento-meta">Jul 2026 &ndash; Present</span>
-                </div>
-                <h3>L2 CFS Engineer &mdash; Client Fulfillment &amp; Build Services</h3>
-                <p>Delivering enterprise Windows 11/10 OS builds, Autopilot Pre-Provisioning troubleshooting, custom PowerShell remediation utilities, and Tier 2/3 escalations for Big Four &amp; Tier-1 clients.</p>
-                <span class="bento-link">View Full Experience <i class="fas fa-arrow-right"></i></span>
-            </a>
-
-            <!-- Card 2: Signature Metric -->
-            <div class="bento-card bento-metric">
-                <span class="bento-eyebrow">Backlog &amp; Compliance</span>
-                <div class="bento-big-num">6-Mo</div>
-                <p>Overdue enterprise device backlog cleared via <strong>Blancco</strong> certified sanitization and full serial-to-certificate sync.</p>
-            </div>
-
-            <!-- Card 3: Core Stack Pills -->
-            <div class="bento-card">
-                <span class="bento-eyebrow">Daily Toolbelt</span>
-                <h3>Endpoint &amp; Automation</h3>
-                <div class="bento-pills">
-                    <span>Windows Autopilot</span>
-                    <span>Intune</span>
-                    <span>PowerShell</span>
-                    <span>Active Directory</span>
-                    <span>Blancco</span>
-                    <span>Linux</span>
-                    <span>Cisco CCNA</span>
-                </div>
-            </div>
-
-            <!-- Card 4: Featured Projects -->
-            <a href="projects.html" class="bento-card bento-span-2">
-                <div class="bento-top">
-                    <span class="bento-eyebrow">Featured Engineering</span>
-                    <span class="bento-meta">6 Documented Projects</span>
-                </div>
-                <h3>SOC Attack &amp; Defense Sim &bull; AI Autonomous Robot &bull; AWS FinOps</h3>
-                <p>Hands-on labs covering Purple Team endpoint remediation (Security Onion, Nessus, Sysmon/Zeek), ROS 2 robotics, and 80% AWS infrastructure cost optimization.</p>
-                <span class="bento-link">Explore Projects <i class="fas fa-arrow-right"></i></span>
-            </a>
-
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- FLOATING MOBILE BOTTOM NAV -->
     <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
@@ -280,7 +286,7 @@
     </div>
 
     <div class="mouse-glow"></div>
-    <script src="script.js?v=5"></script>
+    <script src="script.js?v=5" defer></script>
 
 </body>
 </html>
