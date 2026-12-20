@@ -2,46 +2,41 @@
 <html lang="en">
 <head>
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKFEDB8D7J"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKFEDB8D7J"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-  gtag('config', 'G-ZKFEDB8D7J');
-</script>
+      gtag('config', 'G-ZKFEDB8D7J');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Saket Chahal</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;600;800;900&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
+    <nav>
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo">Saket<span>.</span></a>
 
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
 
-
-
-
-
-<div class="mouse-glow"></div>
-
-
-
-
-
-
-
-
-
- <nav>
-        <div class="container">
-            <a href="index.html" class="nav-logo">Saket Chahal</a>
-            <div class="nav-links">
+            <div class="nav-links" id="navLinks">
                 <a href="index.html">Home</a>
                 <a href="experience.html">Experience</a>
                 <a href="projects.html" class="active">Projects</a>
                 <a href="certifications.html">Certifications</a>
-                <a href="mailto:saketchahal13579@gmail.com" class="nav-btn-contact primary-nav-btn">Contact Me</a>
+                <button type="button" class="nav-btn-contact primary-nav-btn copy-email-btn" data-email="saket@saketchahal.com">
+                    Contact
+                </button>
             </div>
         </div>
     </nav>
@@ -49,7 +44,7 @@
     <section class="container">
         <div class="page-header">
             <h2>Technical Projects</h2>
-            <p style="color: #aaa; margin-top: 10px;">A showcase of Engineering, Cybersecurity, and Data Analysis.</p>
+            <p class="page-subtitle">A showcase of Engineering, Cybersecurity, and Data Analysis.</p>
         </div>
 
         <div class="grid-layout">
@@ -67,7 +62,7 @@
             <div class="card">
                 <img src="assets/images/soc-sim/dashboard.png" alt="SOC Dashboard" class="card-img">
                 <div class="card-body">
-                    <div class="card-title">SOC Analyst Attack & Defense Sim</div>
+                    <div class="card-title">SOC Analyst Attack &amp; Defense Sim</div>
                     <div class="card-skills">Security Onion | SIEM | Nessus | Incident Response</div>
                     <p class="card-desc">Executed a Red/Blue team simulation. Delivered a weaponized payload via PowerShell Empire (Starkiller), established C2 persistence, and performed forensic analysis using Sysmon/Zeek logs to identify IoCs.</p>
                     <a href="assets/reports/soc-sim/report.pdf" target="_blank" class="card-btn btn-report">View Incident Report</a>
@@ -97,7 +92,7 @@
             <div class="card">
                 <img src="assets/images/motor-control/pcb.png" alt="PCB Design" class="card-img">
                 <div class="card-body">
-                    <div class="card-title">Motor Control & Emergency System</div>
+                    <div class="card-title">Motor Control &amp; Emergency System</div>
                     <div class="card-skills">Python Multithreading | LabJack UE9 | PCB</div>
                     <p class="card-desc">Engineered a real-time DC motor control system. Designed a custom PCB with optoisolators and implemented multithreaded safety interrupts (E-Stop/Reset) using Python.</p>
                     <a href="assets/reports/motor-control/report.pdf" target="_blank" class="card-btn btn-report">View Technical Report</a>
@@ -117,17 +112,23 @@
         </div>
     </section>
 
+    <!-- FLOATING MOBILE BOTTOM NAV -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+        <a href="index.html" class="mb-item"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="experience.html" class="mb-item"><i class="fas fa-briefcase"></i><span>Exp</span></a>
+        <a href="projects.html" class="mb-item active"><i class="fas fa-layer-group"></i><span>Projects</span></a>
+        <a href="certifications.html" class="mb-item"><i class="fas fa-certificate"></i><span>Certs</span></a>
+        <a href="assets/resume.pdf?v=2" target="_blank" class="mb-item mb-highlight"><i class="fas fa-file-pdf"></i><span>Resume</span></a>
+    </nav>
 
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast" role="status" aria-live="polite">
+        <i class="fas fa-check-circle"></i>
+        <span>Email copied to clipboard!</span>
+    </div>
 
-
-
-    <script src="script.js"></script>
-
-
-
-
-
+    <div class="mouse-glow"></div>
+    <script src="script.js?v=5"></script>
 
 </body>
-
 </html>
