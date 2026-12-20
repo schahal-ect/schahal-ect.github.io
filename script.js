@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     copyButtons.forEach(function (btn) {
         btn.addEventListener("click", function () {
-            const email = btn.getAttribute("data-email") || "saketchahal13579@gmail.com";
+            const email = btn.getAttribute("data-email") || "saket@saketchahal.com";
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(email).then(function () {
                     showToast(email + " copied!");
